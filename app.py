@@ -10,8 +10,11 @@ def load():
 
 
 st.title("Would this player recommend the game?")
-text = st.text_area("Write a Steam review (English)", max_chars=2000)
+text = st.text_area("Write a Steam review (English)", max_chars=8000)
 
+if len(text) > 2000:
+    st.info("Long review: only the first part (about 512 tokens) is used.")
+    
 if st.button("Predict") and text.strip():
     r = load()(text, truncation=True, max_length=512)[0]
     label = "Recommended" if r["label"] == "LABEL_1" else "Not recommended"

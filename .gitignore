@@ -1,0 +1,23 @@
+# virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+
+# data
+*.csv
+
+# model files and training output
+steam-distilbert/
+out*/
+*.zip
+
+# secrets
+.env
+.streamlit/secrets.toml
+
+# macOS
+.DS_Store
+
+data_stat.py
+note.txt

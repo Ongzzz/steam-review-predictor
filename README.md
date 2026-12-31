@@ -11,7 +11,7 @@ Predicts from the text of an English Steam review whether the player recommends 
 
 
 ## Games
-Assassin's Creed Valhalla, Watch Dogs: Legion, plus Dragon's Dogma 2,
+Assassin's Creed Valhalla, Watch Dogs: Legion, Dragon's Dogma 2,
 Borderlands 4, Battlefield 6, Call of Duty: Modern Warfare 4, EA Sports FC 27,
 Starfield and Planet Zoo 2.
 

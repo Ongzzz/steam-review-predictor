@@ -21,3 +21,6 @@ out*/
 
 data_stat.py
 note.txt
+
+mlflow.db 
+mlruns/

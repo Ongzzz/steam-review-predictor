@@ -6,7 +6,7 @@ Predicts from the text of an English Steam review whether the player recommends 
 
 | Model | Macro F1 | Accuracy |
 |---|---|---|
-| TF-IDF + logistic regression (baseline) | 0.885 | 0.888 |
+| TF-IDF + logistic regression (baseline) | 0.890 | 0.894 |
 | **DistilBERT (deployed)** | **0.911** | **0.914** |
 
 

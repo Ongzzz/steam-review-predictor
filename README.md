@@ -17,3 +17,6 @@ Starfield and Planet Zoo 2.
 
 ## Limitations
 English only. Sarcasm and mixed opinions are often misclassified.
+
+## Link
+Demo: https://steam-review-predictor-z9zdhtaawzylgcuvj42smm.streamlit.app/
